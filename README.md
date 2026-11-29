@@ -14,11 +14,12 @@
 
 ## about
 
-Python/Nix builder. NixOS daily driver.
+Python/Rust/Nix builder. NixOS daily driver.
 
 <p>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/nix-f0f2f5?style=flat-square&logo=nixos&logoColor=7e7eff"><img src="https://img.shields.io/badge/nix-161b22?style=flat-square&logo=nixos&logoColor=7e7eff" alt="Nix"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/python-f0f2f5?style=flat-square&logo=python&logoColor=3572A5"><img src="https://img.shields.io/badge/python-161b22?style=flat-square&logo=python&logoColor=3572A5" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/rust-f0f2f5?style=flat-square&logo=rust&logoColor=dea584"><img src="https://img.shields.io/badge/rust-161b22?style=flat-square&logo=rust&logoColor=dea584" alt="Rust"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/shell-f0f2f5?style=flat-square&logo=gnubash&logoColor=89e051"><img src="https://img.shields.io/badge/shell-161b22?style=flat-square&logo=gnubash&logoColor=89e051" alt="Shell"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/c++-f0f2f5?style=flat-square&logo=cplusplus&logoColor=f34b7d"><img src="https://img.shields.io/badge/c++-161b22?style=flat-square&logo=cplusplus&logoColor=f34b7d" alt="C++"></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/nixos-f0f2f5?style=flat-square&logo=nixos&logoColor=1f2328"><img src="https://img.shields.io/badge/nixos-161b22?style=flat-square&logo=nixos&logoColor=e6edf3" alt="NixOS"></picture>
@@ -54,12 +55,6 @@ Discord in your terminal: voice and video calls, inline images and screen sharin
 Splash screen and display control for the fifine AmpliGame D6 on Linux, worked out by capturing the Windows app's USB traffic.
 
 <a href="https://github.com/owainxyz/splashdeck"><picture><source media="(prefers-color-scheme: light)" srcset="https://stats.gentoo.lol/light/splashdeck.svg"><img src="https://stats.gentoo.lol/splashdeck.svg" alt="splashdeck stats" width="100%"></picture></a>
-
-### [claude-desktop-linux](https://github.com/owainxyz/claude-desktop-linux)
-
-The Windows Claude Desktop app, verified against its signed release and rebuilt to run natively on Linux.
-
-<a href="https://github.com/owainxyz/claude-desktop-linux"><picture><source media="(prefers-color-scheme: light)" srcset="https://stats.gentoo.lol/light/claude-desktop-linux.svg"><img src="https://stats.gentoo.lol/claude-desktop-linux.svg" alt="claude-desktop-linux stats" width="100%"></picture></a>
 
 ### configs
 
