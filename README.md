@@ -25,6 +25,10 @@ Python/Rust/Nix builder. NixOS daily driver.
   <picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/nixos-f0f2f5?style=flat-square&logo=nixos&logoColor=1f2328"><img src="https://img.shields.io/badge/nixos-161b22?style=flat-square&logo=nixos&logoColor=e6edf3" alt="NixOS"></picture>
 </p>
 
+<a href="https://gentoo.lol/msg"><picture><source media="(prefers-color-scheme: light)" srcset="https://stats.gentoo.lol/light/about.svg"><img src="https://stats.gentoo.lol/about.svg" alt="about" width="100%"></picture></a>
+
+<p><a href="https://gentoo.lol/scrots">scrots</a> · <a href="https://gentoo.lol/msg">shoot me a message</a> · <a href="https://gentoo.lol/privacy">privacy</a></p>
+
 ## contact
 
 <a href="https://gentoo.lol/contact"><picture><source media="(prefers-color-scheme: light)" srcset="https://stats.gentoo.lol/light/contact.svg"><img src="https://stats.gentoo.lol/contact.svg" alt="contact@gentoo.lol" width="100%"></picture></a>
