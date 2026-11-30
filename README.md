@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="banner.jpg" alt="banner" width="100%">
-</p>
-
-<p align="center">
   <a href="mailto:contact@gentoo.lol">contact@gentoo.lol</a> · <a href="https://gentoo.lol/contact">gentoo.lol/contact</a>
 </p>
 
