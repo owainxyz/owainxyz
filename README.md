@@ -60,6 +60,12 @@ Splash screen and display control for the fifine AmpliGame D6 on Linux, worked o
 
 <a href="https://github.com/owainxyz/splashdeck"><picture><source media="(prefers-color-scheme: light)" srcset="https://stats.gentoo.lol/light/splashdeck.svg"><img src="https://stats.gentoo.lol/splashdeck.svg" alt="splashdeck stats" width="100%"></picture></a>
 
+### [nollie-rgb-linux](https://github.com/owainxyz/nollie-rgb-linux)
+
+Lighting, startup effects and custom boot animations for the Nollie16 RGB controller on Linux.
+
+<a href="https://github.com/owainxyz/nollie-rgb-linux"><picture><source media="(prefers-color-scheme: light)" srcset="https://stats.gentoo.lol/light/nollie-rgb-linux.svg"><img src="https://stats.gentoo.lol/nollie-rgb-linux.svg" alt="nollie-rgb-linux stats" width="100%"></picture></a>
+
 ### configs
 
 | repo | |
