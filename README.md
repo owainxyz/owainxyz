@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:contact@gentoo.lol">contact@gentoo.lol</a> · <a href="https://gentoo.lol/contact">gentoo.lol/contact</a>
+  <a href="mailto:contact@gentoo.lol">contact@gentoo.lol</a> · <a href="mailto:owain@owain.onl">owain@owain.onl</a> · <a href="https://gentoo.lol/contact">gentoo.lol/contact</a>
 </p>
 
 <p align="center">
